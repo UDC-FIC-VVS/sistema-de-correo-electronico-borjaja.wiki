@@ -15,4 +15,4 @@
 * [Un servizo de arquivado de correo (`Archivador`) debe permitir almacenar correos electrónicos sempre que o seu espazo dispoñible o faga posible. Co fin de proporcionar un servizo de arquivado de correo escalable, os arquivadores poden organizarse xerarquicamente de forma que un arquivador sobrecargado (isto é, sen espazo dispoñible) podería delegar a responsabilidade do arquivado dun correo noutro arquivador. Os servizos de arquivado tratarán carpetas e mensaxes sen distinción.](https://github.com/UDC-FIC-VVS/sistema-de-correo-electronico-borjaja/wiki/Archivador)
 
 * [Debe implementarse a posibilidade de que os servizos de arquivado inclúan un servizo
-de log que rexistre por saída estándar información sobre as peticións recibidas]()
+de log que rexistre por saída estándar información sobre as peticións recibidas](https://github.com/UDC-FIC-VVS/sistema-de-correo-electronico-borjaja/wiki/Logs)

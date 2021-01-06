@@ -2,7 +2,8 @@
 
 * [Un correo electrónico (`Mensaje`) debe ser un arquivo de texto plano (`Texto`) cunha marca de lectura, marca que debe ser editable (debe poderse marcar un correo electrónico como lido ou non lido segundo se queira). Os correos electrónicos poderán organizarse en carpetas, que á súa vez poderán estar contidas noutras carpetas.](https://github.com/UDC-FIC-VVS/sistema-de-correo-electronico-borjaja/wiki/Correos-electr%C3%B3nicos-(Mensajes))
 
-* As mensaxes poden levar cabeceiras asociadas, isto é, pares nome/valor (como por exemplo "`Asunto`"/"`Ola`" ou "`Destinatario`"/"`persoa@udc.es`"). Loxicamente, a presencia de cabeceiras afecta tanto ao tamaño como ao aspecto da mensaxe á que acompañan.
+* [As mensaxes poden levar cabeceiras asociadas, isto é, pares nome/valor (como por exemplo "`Asunto`"/"`Ola`" ou "`Destinatario`"/"`persoa@udc.es`"). Loxicamente, a presencia de cabeceiras afecta tanto ao tamaño como ao aspecto da mensaxe á que acompañan.](https://github.com/UDC-FIC-VVS/sistema-de-correo-electronico-borjaja/wiki/Cabeceiras)
+
 * As mensaxes poden tamén levar un ou varios arquivos adxuntos, afectando a súa presencia tanto ao tamaño como ao aspecto da mensaxe á que acompañan. De feito, debe poder ser posible empregar mensaxes completas como anexos (reenvíos).
 * A operación de procura consultará o contido dos correos electrónicos. As procuras realizadas sobre carpetas funcionarán recursivamente, e o resultado consistirá nas mensaxes para as que o seu contido (arquivo asociado) responde ao criterio de procura.
 * Debe implementarse a posibilidade de limitar a cantidade de resultados devoltos se o volume de resultados obtidos fose moi elevado.

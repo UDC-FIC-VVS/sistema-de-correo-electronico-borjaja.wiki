@@ -1,0 +1,1 @@
+Debe implementarse a posibilidade de que os servizos de arquivado inclúan un servizo de log que rexistre por saída estándar información sobre as peticións recibidas

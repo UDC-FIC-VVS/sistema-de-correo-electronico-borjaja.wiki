@@ -1,0 +1,1 @@
+O sistema debe permitir manexar o correo electrónico dunha persoa, así como un conxunto de servizos de arquivado de correo, de xeito que sexa posible explorar, ler e arquivar correos electrónicos, realizar procuras neles e xestionar os arquivadores de correo.

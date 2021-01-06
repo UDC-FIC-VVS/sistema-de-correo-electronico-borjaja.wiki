@@ -1,1 +1,1 @@
-Welcome to the sistema-de-correo-electronico-borjaja wiki!
+[Requisitos](https://github.com/UDC-FIC-VVS/sistema-de-correo-electronico-borjaja/wiki/Requisitos)

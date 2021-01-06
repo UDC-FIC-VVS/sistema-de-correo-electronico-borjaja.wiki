@@ -10,7 +10,8 @@
 
 * [Debe implementarse a posibilidade de limitar a cantidade de resultados devoltos se o volume de resultados obtidos fose moi elevado.](https://github.com/UDC-FIC-VVS/sistema-de-correo-electronico-borjaja/wiki/Limitaci%C3%B3ns-nas-procuras)
 
-* A operación de exploración só funciona sobre carpetas, mais nese caso non funcionará recursivamente.
+* [A operación de exploración só funciona sobre carpetas, mais nese caso non funcionará recursivamente.](https://github.com/UDC-FIC-VVS/sistema-de-correo-electronico-borjaja/wiki/Exploraci%C3%B3n)
+
 * Un servizo de arquivado de correo (`Archivador`) debe permitir almacenar correos electrónicos sempre que o seu espazo dispoñible o faga posible. Co fin de proporcionar un servizo de arquivado de correo escalable, os arquivadores poden organizarse xerarquicamente de forma que un arquivador sobrecargado (isto é, sen espazo dispoñible) podería delegar a responsabilidade do arquivado dun correo noutro arquivador. Os servizos de arquivado tratarán carpetas e mensaxes sen distinción.
 * Debe implementarse a posibilidade de que os servizos de arquivado inclúan un servizo
 de log que rexistre por saída estándar información sobre as peticións recibidas

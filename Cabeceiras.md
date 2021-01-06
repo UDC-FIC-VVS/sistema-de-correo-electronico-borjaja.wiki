@@ -1,0 +1,1 @@
+As mensaxes poden levar cabeceiras asociadas, isto é, pares nome/valor (como por exemplo "Asunto"/"Ola" ou "Destinatario"/"persoa@udc.es"). Loxicamente, a presencia de cabeceiras afecta tanto ao tamaño como ao aspecto da mensaxe á que acompañan.

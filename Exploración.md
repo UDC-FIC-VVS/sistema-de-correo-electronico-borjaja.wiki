@@ -1,0 +1,1 @@
+A operación de exploración só funciona sobre carpetas, mais nese caso non funcionará recursivamente.

@@ -4,7 +4,8 @@
 
 * [As mensaxes poden levar cabeceiras asociadas, isto é, pares nome/valor (como por exemplo "`Asunto`"/"`Ola`" ou "`Destinatario`"/"`persoa@udc.es`"). Loxicamente, a presencia de cabeceiras afecta tanto ao tamaño como ao aspecto da mensaxe á que acompañan.](https://github.com/UDC-FIC-VVS/sistema-de-correo-electronico-borjaja/wiki/Cabeceiras)
 
-* As mensaxes poden tamén levar un ou varios arquivos adxuntos, afectando a súa presencia tanto ao tamaño como ao aspecto da mensaxe á que acompañan. De feito, debe poder ser posible empregar mensaxes completas como anexos (reenvíos).
+* [As mensaxes poden tamén levar un ou varios arquivos adxuntos, afectando a súa presencia tanto ao tamaño como ao aspecto da mensaxe á que acompañan. De feito, debe poder ser posible empregar mensaxes completas como anexos (reenvíos).](https://github.com/UDC-FIC-VVS/sistema-de-correo-electronico-borjaja/wiki/Adjuntos)
+
 * A operación de procura consultará o contido dos correos electrónicos. As procuras realizadas sobre carpetas funcionarán recursivamente, e o resultado consistirá nas mensaxes para as que o seu contido (arquivo asociado) responde ao criterio de procura.
 * Debe implementarse a posibilidade de limitar a cantidade de resultados devoltos se o volume de resultados obtidos fose moi elevado.
 * A operación de exploración só funciona sobre carpetas, mais nese caso non funcionará recursivamente.
